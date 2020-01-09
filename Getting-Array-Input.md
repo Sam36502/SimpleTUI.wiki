@@ -75,7 +75,8 @@ Enter the value of the selected cell.
 
 [0.99999][3.14159][399.99]
 Is this correct?
-(y/n) -->
+(y/n) --> y
+// Array {0.99999, 3.14159, 399.99} is returned.
 ```
 
 ## String Array
@@ -91,18 +92,19 @@ How many values do you want to enter?
 
 [#][ ][ ]
 Enter the value of the selected cell.
---> Hello,
+--> Hello
 
-[Hello,][#][ ]
+[Hello][#][ ]
 Enter the value of the selected cell.
 --> World!
 
-[Hello,][World!][#]
+[Hello][World!][#]
 Enter the value of the selected cell.
 --> How are you?
 
 
-[Hello,][World!][How are you?]
+[Hello][World!][How are you?]
 Is this correct?
-(y/n) -->
+(y/n) --> y
+// Array {"Hello", "World!", "How are you?"} is returned.
 ```
