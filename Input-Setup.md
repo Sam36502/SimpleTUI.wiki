@@ -13,7 +13,7 @@ scanner is open, and false if the scanner is closed.
 By default, whenever the user is prompted for input, the console displays `-->` . If you would like a different input prompt, this can be changed with the `Input.setPrompt()` method. Simply pass a String with the desired prompt.
 
 Example:
-
+```
 Input.getInt();
 // How the prompt looks by default
 --> 25
@@ -25,3 +25,4 @@ Input.getInt();
 // so if you want to distance the prompt from the input value, make
 // sure to add one in the string.
 >>25
+```
