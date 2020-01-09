@@ -96,7 +96,6 @@ answer easily. This is done via the `Input.getBool()` method. The user
 will be prompted with the usual prompt as well as "(y/n)". If the user
 enters "yes" or "y", the function returns true. Otherwise, if the input
 is "no" or "n", the function returns false.
-returns false.
 
 Example:
 ```
