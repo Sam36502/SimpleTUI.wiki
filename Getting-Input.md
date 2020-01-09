@@ -1,29 +1,6 @@
 ## Setup
-To be able to read input from the user, you must first open the
-input scanner with `Input.openScanner()`. You should also use
-`Input.closeScanner()` once you are finished getting input from the user.
-If you wish to know whether the Scanner is currently open or not, you
-can use the `Input.isOpened()` method. This returns a boolean `true` if
-the Scanner is open and `false` otherwise.
-
-By default, whenever the user is prompted for input, the console displays
-`--> `. If you would like a different input prompt, this can be changed
-with the `Input.setPrompt()` method. Simply pass a String with the desired
-prompt.
-
-Example:
-```
-Input.getInt();
-// How the prompt looks by default
---> 25
-
-Input.setPrompt("hello");
-Input.getInt();
-
-// How the prompt looks after being changed. Note, no characters are added,
-// so adding a space to the end of your prompt makes sense.
-hello25
-```
+All input requires the input scanner to be open.
+For more info see [Input Setup](https://github.com/Sam36502/SimpleTUI/wiki/Input-Setup).
 
 ## Strings
 Getting a string is the simplest input as it requires no inherant validation.
