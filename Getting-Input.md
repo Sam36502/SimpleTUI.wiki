@@ -1,5 +1,3 @@
-# Single Inputs
-
 ## Setup
 To be able to read input from the user, you must first open the
 input scanner with `Input.openScanner()`. You should also use
