@@ -9,7 +9,9 @@ row by row for the contents of a matrix. It also displays a representation of th
 matrix which contains the content already entered and the currently selected square.
 The user is asked to enter their value for each cell and once they have filled the
 matrix, they are asked to confirm its contents. If they don't confirm, they can fill
-in the matrix again with different data. Otherwise, the matrix is returned.
+in the matrix again with different data. Otherwise, the matrix is returned. Also note,
+the screen is "cleared" after every value that is entered. For more information on
+screen clearing [Output](https://github.com/Sam36502/SimpleTUI/wiki/Output).
 
 Example:
 ```
