@@ -1,9 +1,6 @@
 # Welcome to the SimpleTUI wiki!
 
-***
-
-Latest Version Download:
-[SimpleTUI_2.1.0.jar](https://github.com/Sam36502/SimpleTUI/raw/master/release/SimpleTUI_2.1.0.jar)
+### Latest Version Download: [SimpleTUI_2.1.0.jar](https://github.com/Sam36502/SimpleTUI/raw/master/release/SimpleTUI_2.1.0.jar)
 
 [Older Versions](https://github.com/Sam36502/SimpleTUI/releases)
 
