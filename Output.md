@@ -41,7 +41,7 @@ Output.rightAlign("Hello!", 5);
 // Returns "Hello!"
 ```
 
-### Right Align
+### Centre Align
 If you want to format a string to have all the text moved
 to the centre of a fixed size string and padded with spaces,
 then the `centerAlign(string, length)` method is what you need.
